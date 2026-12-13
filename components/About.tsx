@@ -18,7 +18,7 @@ const team = [
     name: 'Toash Nikil',
     role: 'Lead Developer',
     image: '/team/nikhil.jpg',
-    linkedin: 'https://linkedin.com/in/your-profile',
+    linkedin: 'https://www.linkedin.com/in/toash-bandara-3273ba1aa/',
   },
   {
     initials: 'SB',
